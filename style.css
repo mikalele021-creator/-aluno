@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+align-items: center;
+display: flex;
+text-align: center;
+height: 80vh;
+gap: 80px;
+justify-content: center;
+padding-top: 40px;
+
+}
